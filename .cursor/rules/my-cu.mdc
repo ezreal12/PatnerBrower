@@ -1,0 +1,6 @@
+---
+description: 소스코드를 수정 후 gradlew를 이용하여 빌드 테스트를 하세요.
+globs: 
+alwaysApply: false
+---
+이 프로젝트는 ADB가 설치되어 있으며 바로 빌드가 가능합니다. 소스코드를 수정 후 gradlew를 이용하여 빌드 테스트를 하세요. Run을 실행할 필요는 없으며 빌드만 확인하면 됩니다.
